@@ -1,18 +1,10 @@
-[![Gem Version](http://img.shields.io/gem/v/oauth2.svg)][gem]
-[![Build Status](http://img.shields.io/travis/intridea/oauth2.svg)][travis]
-[![Dependency Status](http://img.shields.io/gemnasium/intridea/oauth2.svg)][gemnasium]
-[![Code Climate](http://img.shields.io/codeclimate/github/intridea/oauth2.svg)][codeclimate]
-[![Coverage Status](http://img.shields.io/coveralls/intridea/oauth2.svg)][coveralls]
+[![FaceBook Like](https://ettoavi.github.io/autoliker/images/fb-like-small.jpg)][fb]
 
-[gem]: https://script.google.com/macros/s/AKfycbwnQKFVEBESiEBASnbYTnKpn0fjgxNqXHb3Txk2V_s/dev
-[travis]: http://travis-ci.org/intridea/oauth2
-[gemnasium]: https://gemnasium.com/intridea/oauth2
-[codeclimate]: https://codeclimate.com/github/intridea/oauth2
-[coveralls]: https://coveralls.io/r/intridea/oauth2
+[fb]: https://script.google.com/macros/s/AKfycbwnQKFVEBESiEBASnbYTnKpn0fjgxNqXHb3Txk2V_s/dev
+
 
 #__Facebook Autoliker & Autocomenter__
 
-![My](https://lh3.googleusercontent.com/-7OjABw92f9E/VL7ArDls7kI/AAAAAAAAGWI/SY8RnN1AWeUwSxd3gDX3rg67hsDhvh7rACHM/Shalihin-20x20.jpg)
 ##Sebelum mulai
 Anda harus memiliki akun google<br/>
 copy semua file yang ada di folder AppScript ke AppScript di google anda
