@@ -1,17 +1,43 @@
-[![FaceBook Like](https://ettoavi.github.io/autoliker/images/fb-like-small.jpg)][fb]
+<!---
+<style>
+.tb width="100%;"
+</style>
+--->
 
-[fb]: https://script.google.com/macros/s/AKfycbwnQKFVEBESiEBASnbYTnKpn0fjgxNqXHb3Txk2V_s/dev
+{| style="text-align: left; width:40em" 
+|-
+! style="width:30em;" |[[https://ettoavi.github.io/autoliker/images/fb-like-small.jpg | link=facebook.com]]
+! style="text-align: left;" align="left" | [https://en.wikipedia.org/wiki/Help:Cheatsheet]
+|-
+|}
 
+='''Facebook Autoliker & Autocomenter'''=
 
-#__Facebook Autoliker & Autocomenter__
-
+=='''Sebelum Mulai'''==
+<div style="width:100%;font-size:162%; border:none; margin:0; padding:.1em; color:#000;">
+{| style="width:880px; border:none; background:none;"
+|-
+! style="width:100%;" colspan="2"|<div style="width:880px;font-size:162%; border:none; margin:0; padding:.1em; color:#000;">Welcome to [[Wikipedia]],</div>
+|-
+! style="width:100%;" |PREREQUISITE
+! style="text-align: left;" align="left" | [https://en.wikipedia.org/wiki/Help:Cheatsheet]
+|-
+|}
+</div>
 ##Sebelum mulai
+|Prerequisit|Keterangan|
+|:--|:--|
+|Akun Google|- harus ada|
+|Google Cliet|- harus ada
+|Akun Facebook|- harus ada|
 * Dartar Akun
 * Dartar Akun
 * Dartar Akun
 * Dartar Akun
 
-Anda harus memiliki akun google<br/>
+
+
+> Anda harus memiliki akun google<br/>
 copy semua file yang ada di folder AppScript ke AppScript di google anda
 
 ###Membuat Akses Token
