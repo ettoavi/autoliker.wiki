@@ -6,6 +6,11 @@
 #__Facebook Autoliker & Autocomenter__
 
 ##Sebelum mulai
+* Dartar Akun
+* Dartar Akun
+* Dartar Akun
+* Dartar Akun
+
 Anda harus memiliki akun google<br/>
 copy semua file yang ada di folder AppScript ke AppScript di google anda
 
